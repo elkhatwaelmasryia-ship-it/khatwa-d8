@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B2440">
+<title>الخطوة أكاديمي — منصة تعليمية</title>
+<meta name="description" content="منصة الخطوة أكاديمي التعليمية — نموذج تصميم تفاعلي (بيانات تجريبية).">
+<link rel="icon" type="image/png" href="logo-mark.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style2.css">
+<link rel="stylesheet" href="style3.css">
+<script>
+/* apply saved appearance before first paint */
+(function(){
+  try{
+    var s=JSON.parse(localStorage.getItem('khatwa_d8')||'{}');
+    var r=document.documentElement;
+    if(s.theme==='dark') r.setAttribute('data-theme','dark');
+    if(s.accent) r.style.setProperty('--accent', s.accent);
+    if(s.lang==='en'){ r.setAttribute('lang','en'); r.setAttribute('dir','ltr'); }
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+<div id="app">
+  <header id="hdr" class="hdr"></header>
+  <main id="main" class="main" tabindex="-1"></main>
+  <nav id="tabbar" class="tabbar" aria-label="التنقل الرئيسي"></nav>
+</div>
+<div id="sheet-host" class="sheet-host" aria-hidden="true"></div>
+<div id="toast-host" class="toast-host" aria-live="polite"></div>
+<div id="overlay" class="overlay"></div>
+
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="core2.js"></script>
+<script src="views1.js"></script>
+<script src="views2.js"></script>
+<script src="views3.js"></script>
+<script src="actions.js"></script>
+<script>boot();</script>
+</body>
+</html>
