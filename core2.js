@@ -128,7 +128,8 @@ function render() {
   hdr.classList.remove('hidden');
 
   main.classList.toggle('no-tab', bare || !S.auth);
-  main.innerHTML = `<div class="view">${view(r)}</div>`;
+  const html = view(r);
+  main.innerHTML = bare ? html : `<div class="view">${html}</div>`;
   tab.innerHTML = bare ? '' : tabbarHTML(r);
   tab.classList.remove('hidden');
 
